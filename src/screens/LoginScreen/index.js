@@ -79,7 +79,7 @@ const LoginScreen = () => {
                 <View style={styles.inputContainer}>
                     <LabelText>Email</LabelText>
                     <TextInput
-                        placeholder="email@email.com"
+                        placeholder="Enter Email"
                         style={styles.input}
                         value={email}
                         onChangeText={setEmail}
@@ -90,7 +90,7 @@ const LoginScreen = () => {
                 <View style={styles.inputContainer}>
                     <LabelText>Password</LabelText>
                     <TextInput
-                        placeholder="Password"
+                        placeholder="Enter Password"
                         secureTextEntry
                         style={styles.input}
                         value={password}
